@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "693704786774",
+    "project_id": "ciputra-20390",
+    "storage_bucket": "ciputra-20390.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:693704786774:android:3b155f2776c7e69475ccf7",
+        "android_client_info": {
+          "package_name": "com.example.thuchanh3"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "693704786774-59jdsur07k7lqlnle2hjhnnp1sf932b3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTAzjizOC_EDEPHidf4IrGHkMPu1hp_K4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "693704786774-59jdsur07k7lqlnle2hjhnnp1sf932b3.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
